@@ -1,0 +1,846 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Hall Strength & Performance — 2026 Coaching Experience</title>
+<meta name="description" content="Bespoke 1:1 coaching for Erg, Hyrox & Hybrid performance. Built by world-record holder James Hall."/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  /* === 2026 FITNESS DESIGN SYSTEM === */
+  :root{
+    --bg:#0a0a0a;
+    --bg-2:#111111;
+    --ink:#f5f1e8;
+    --muted:#8a8a85;
+    --line:rgba(255,255,255,.08);
+    --accent:#d4ff3a;       /* electric lime — 2026 trend */
+    --accent-2:#ff4d2e;     /* sport orange */
+    --gold:#c9a24a;
+    --glass:rgba(255,255,255,.04);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--bg);color:var(--ink);
+    font-family:'Inter',sans-serif;
+    overflow-x:hidden;line-height:1.5;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%;display:block}
+  ::selection{background:var(--accent);color:#000}
+
+  /* Animated noise/grain */
+  body::before{
+    content:"";position:fixed;inset:0;pointer-events:none;z-index:1;opacity:.05;
+    background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  /* === NAV === */
+  nav{
+    position:fixed;top:0;left:0;right:0;z-index:100;
+    padding:18px 32px;display:flex;align-items:center;justify-content:space-between;
+    backdrop-filter:blur(20px);background:rgba(10,10,10,.6);
+    border-bottom:1px solid var(--line);
+  }
+  .logo{display:flex;align-items:center;gap:10px}
+  .logo img{height:54px;width:auto}
+  .nav-links{display:flex;gap:28px;align-items:center;font-size:13px;letter-spacing:.08em;text-transform:uppercase;font-weight:500}
+  .nav-links a{position:relative;transition:color .3s;color:#cfcfcf}
+  .nav-links a:hover{color:var(--accent)}
+  .nav-links a::after{content:"";position:absolute;left:0;bottom:-6px;width:0;height:2px;background:var(--accent);transition:width .3s}
+  .nav-links a:hover::after{width:100%}
+  .cta-nav{
+    background:var(--accent);color:#000;padding:14px 22px;border-radius:999px;
+    font-weight:700;letter-spacing:.05em;transition:transform .3s, box-shadow .3s;
+    display:inline-flex;align-items:center;gap:8px;
+  }
+  .cta-nav:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(212,255,58,.35)}
+  .menu-toggle{display:none;background:none;border:0;color:#fff;font-size:24px;cursor:pointer}
+
+  /* === HERO === */
+  .hero{
+    min-height:100vh;padding:140px 32px 80px;position:relative;
+    display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;
+    max-width:1400px;margin:0 auto;overflow:hidden;
+  }
+  .hero::before{
+    content:"";position:absolute;width:600px;height:600px;border-radius:50%;
+    background:radial-gradient(circle,var(--accent) 0%,transparent 70%);
+    opacity:.15;top:-100px;left:-100px;filter:blur(80px);animation:float 12s ease-in-out infinite;
+  }
+  .hero::after{
+    content:"";position:absolute;width:500px;height:500px;border-radius:50%;
+    background:radial-gradient(circle,var(--accent-2) 0%,transparent 70%);
+    opacity:.12;bottom:-100px;right:-100px;filter:blur(80px);animation:float 14s ease-in-out infinite reverse;
+  }
+  @keyframes float{0%,100%{transform:translate(0,0)}50%{transform:translate(50px,30px)}}
+
+  .hero-content{position:relative;z-index:2}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:10px;
+    font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--accent);
+    padding:8px 16px;border:1px solid var(--accent);border-radius:999px;margin-bottom:32px;
+  }
+  .eyebrow .dot{width:6px;height:6px;background:var(--accent);border-radius:50%;animation:pulse 2s infinite}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+
+  h1.display{
+    font-family:'Bebas Neue',sans-serif;font-size:clamp(56px,8vw,128px);
+    line-height:.92;letter-spacing:-.01em;text-transform:uppercase;
+    margin-bottom:28px;
+  }
+  h1.display .word{display:block}
+  h1.display .gradient{
+    background:linear-gradient(135deg,var(--accent) 0%,#fff 50%,var(--accent-2) 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .hero p.lead{font-size:17px;color:#bbbbb5;max-width:540px;margin-bottom:40px;line-height:1.65}
+
+  .hero-cta-row{display:flex;flex-wrap:wrap;gap:16px;align-items:center}
+  .btn{
+    display:inline-flex;align-items:center;gap:10px;
+    padding:18px 28px;font-weight:700;font-size:14px;letter-spacing:.08em;text-transform:uppercase;
+    border-radius:999px;transition:all .3s;cursor:pointer;border:0;
+  }
+  .btn-primary{background:var(--accent);color:#000}
+  .btn-primary:hover{transform:translateY(-3px);box-shadow:0 15px 40px rgba(212,255,58,.4)}
+  .btn-outline{border:1.5px solid rgba(255,255,255,.25);color:#fff;background:transparent}
+  .btn-outline:hover{border-color:var(--accent);color:var(--accent)}
+  .btn-ghost{color:#cfcfcf;padding:18px 8px}
+  .btn-ghost:hover{color:var(--accent)}
+
+  .hero-image{
+    position:relative;border-radius:24px;overflow:hidden;
+    aspect-ratio:1/1;width:100%;
+    border:1px solid var(--line);
+    box-shadow:0 30px 80px rgba(0,0,0,.6);
+  }
+  .hero-image img{width:100%;height:100%;object-fit:cover;filter:contrast(1.05) saturate(1.05)}
+  .hero-image::after{
+    content:"";position:absolute;inset:0;
+    background:linear-gradient(180deg,transparent 50%,rgba(0,0,0,.6) 100%);
+  }
+  .stat-card{
+    position:absolute;bottom:24px;left:24px;
+    background:rgba(10,10,10,.7);backdrop-filter:blur(20px);
+    border:1px solid var(--line);padding:20px 24px;border-radius:16px;z-index:2;
+  }
+  .stat-card .num{font-family:'Bebas Neue';font-size:48px;color:var(--accent);line-height:1}
+  .stat-card .label{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#aaa;margin-top:4px}
+/* === MARQUEE === */
+  .marquee{
+    overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+    padding:24px 0;background:#0e0e0e;
+  }
+  .marquee-track{
+    display:flex;gap:48px;white-space:nowrap;animation:scroll 40s linear infinite;
+    font-family:'Bebas Neue';font-size:32px;letter-spacing:.05em;
+  }
+  .marquee-track span{display:flex;align-items:center;gap:48px;color:#fff}
+  .marquee-track .star{color:var(--accent)}
+  @keyframes scroll{to{transform:translateX(-50%)}}
+
+  /* === SECTIONS === */
+  section{padding:120px 32px;position:relative}
+  .container{max-width:1280px;margin:0 auto}
+  .section-label{
+    display:inline-block;font-size:11px;letter-spacing:.3em;text-transform:uppercase;
+    color:var(--accent);margin-bottom:16px;
+  }
+  .section-label::before{content:"— ";color:var(--accent)}
+  h2.section-title{
+    font-family:'Bebas Neue';font-size:clamp(40px,6vw,84px);
+    line-height:.95;text-transform:uppercase;margin-bottom:24px;letter-spacing:-.01em;
+  }
+  h2.section-title em{font-style:normal;color:var(--accent)}
+
+  /* === COACH === */
+  .coach{display:grid;grid-template-columns:1fr 1.2fr;gap:80px;align-items:center}
+  .coach-img{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:4/5}
+  .coach-img img{width:100%;height:100%;object-fit:cover}
+  .coach-img::before{
+    content:"";position:absolute;inset:0;border:1px solid var(--accent);border-radius:24px;
+    transform:translate(16px,16px);z-index:-1;
+  }
+  .coach-badges{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:32px}
+  .coach-badge{
+    background:var(--glass);border:1px solid var(--line);padding:20px;border-radius:16px;
+    transition:all .3s;
+  }
+  .coach-badge:hover{border-color:var(--accent);transform:translateY(-4px)}
+  .coach-badge .b-num{font-family:'Bebas Neue';font-size:36px;color:var(--accent);line-height:1}
+  .coach-badge .b-lab{font-size:12px;color:#aaa;margin-top:6px;letter-spacing:.05em}
+
+  /* === SERVICES === */
+  .services-grid{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:60px;
+  }
+  .service{
+    position:relative;border-radius:24px;overflow:hidden;aspect-ratio:4/5;
+    cursor:pointer;transition:transform .5s;
+  }
+  .service:hover{transform:translateY(-8px)}
+  .service img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+  .service:hover img{transform:scale(1.08)}
+  .service::after{
+    content:"";position:absolute;inset:0;
+    background:linear-gradient(180deg,transparent 30%,rgba(0,0,0,.95) 100%);
+  }
+  .service-content{
+    position:absolute;bottom:0;left:0;right:0;padding:32px;z-index:2;
+  }
+  .service-content h3{
+    font-family:'Bebas Neue';font-size:30px;text-transform:uppercase;
+    letter-spacing:.02em;margin-bottom:12px;
+  }
+  .service-content p{font-size:14px;color:#ccc;margin-bottom:20px;line-height:1.55}
+  .service-link{
+    display:inline-flex;align-items:center;gap:8px;color:var(--accent);
+    font-size:12px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;
+  }
+  .service-num{
+    position:absolute;top:24px;left:24px;z-index:2;
+    font-family:'Bebas Neue';font-size:18px;color:var(--accent);
+    background:rgba(0,0,0,.5);backdrop-filter:blur(10px);
+    padding:8px 14px;border-radius:999px;border:1px solid rgba(212,255,58,.3);
+  }
+
+  /* === TESTIMONIAL HERO === */
+  .testimonial-hero{
+    background:url('https://hall-strength.vercel.app/images/bg.webp') center/cover;
+    position:relative;padding:160px 32px;text-align:center;
+  }
+  .testimonial-hero::before{
+    content:"";position:absolute;inset:0;background:rgba(0,0,0,.78);
+  }
+  .testimonial-hero .container{position:relative;z-index:2;max-width:900px}
+  .testimonial-hero blockquote{
+    font-family:'Space Grotesk';font-size:clamp(22px,2.6vw,34px);
+    line-height:1.4;font-weight:400;font-style:italic;margin:32px 0;
+  }
+  .testimonial-hero .author{
+    font-size:14px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);
+  }
+
+  /* === STATS === */
+  .stats-row{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:0;
+    border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+  }
+  .stat-cell{
+    padding:60px 32px;text-align:center;border-right:1px solid var(--line);
+  }
+  .stat-cell:last-child{border-right:0}
+  .stat-cell .n{font-family:'Bebas Neue';font-size:80px;color:var(--accent);line-height:1}
+  .stat-cell .l{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#aaa;margin-top:12px}
+
+  /* === REVIEWS === */
+  .reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:60px}
+  .review{
+    background:var(--glass);border:1px solid var(--line);border-radius:20px;padding:32px;
+    transition:all .3s;
+  }
+  .review:hover{border-color:var(--accent);transform:translateY(-6px)}
+  .stars{color:var(--accent);font-size:14px;letter-spacing:4px;margin-bottom:20px}
+  .review p{font-size:15px;line-height:1.65;color:#ddd;margin-bottom:24px}
+  .reviewer{display:flex;align-items:center;gap:14px}
+  .avatar{
+    width:48px;height:48px;border-radius:50%;background:var(--accent);
+    color:#000;display:flex;align-items:center;justify-content:center;
+    font-weight:800;font-size:14px;
+  }
+  .reviewer .name{font-weight:600;font-size:14px}
+  .reviewer .role{font-size:12px;color:#999;margin-top:2px}
+
+  /* === SYSTEM === */
+  .system-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:60px}
+  .system-card{
+    background:var(--glass);border:1px solid var(--line);padding:36px;border-radius:20px;
+    position:relative;overflow:hidden;transition:all .4s;
+  }
+  .system-card:hover{border-color:var(--accent);background:rgba(212,255,58,.04)}
+  .system-card .step{
+    font-family:'Bebas Neue';font-size:64px;color:var(--accent);line-height:1;
+    margin-bottom:20px;opacity:.4;
+  }
+  .system-card h4{font-size:20px;margin-bottom:12px;font-weight:700}
+  .system-card p{font-size:14px;color:#aaa;line-height:1.6}
+
+  /* === GALLERY (mixed video + image masonry) === */
+  .vgallery{
+    display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:160px;gap:14px;margin-top:60px;
+  }
+  .vg-item{
+    position:relative;border-radius:22px;overflow:hidden;
+    border:1px solid var(--line);background:#0d0d0d;
+    box-shadow:0 20px 50px rgba(0,0,0,.45);
+    transition:transform .5s, box-shadow .5s, border-color .5s;
+  }
+  .vg-item:hover{transform:translateY(-6px);border-color:var(--gold);box-shadow:0 30px 60px rgba(201,162,74,.25)}
+  .vg-item img,.vg-item video{
+    width:100%;height:100%;object-fit:cover;display:block;
+    filter:contrast(1.05) saturate(1.05);transition:transform 1s;
+  }
+  .vg-item:hover img,.vg-item:hover video{transform:scale(1.06)}
+  .vg-item::after{
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background:linear-gradient(180deg,transparent 60%,rgba(0,0,0,.55) 100%);
+  }
+  .vg-tag{
+    position:absolute;left:14px;bottom:14px;z-index:2;
+    font-size:10px;letter-spacing:.25em;text-transform:uppercase;color:#fff;
+    background:rgba(0,0,0,.55);backdrop-filter:blur(10px);
+    padding:6px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.15);
+  }
+  .vg-tag.gold{color:var(--gold);border-color:rgba(201,162,74,.35)}
+  /* spans */
+  .vg-tall{grid-row:span 3}
+  .vg-wide{grid-column:span 2;grid-row:span 2}
+  .vg-big{grid-column:span 2;grid-row:span 3}
+  .vg-sm{grid-row:span 2}
+  @media(max-width:900px){
+    .vgallery{grid-template-columns:repeat(2,1fr);grid-auto-rows:140px}
+    .vg-big,.vg-wide{grid-column:span 2}
+  }
+
+  /* === CLIENT LOGOS === */
+  .clients{
+    padding:64px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+    background:linear-gradient(180deg,#080808 0%,#0c0c0c 100%);
+    overflow:hidden;
+  }
+  .clients-label{
+    text-align:center;font-size:11px;letter-spacing:.4em;text-transform:uppercase;
+    color:var(--gold);margin-bottom:32px;
+  }
+  .logos-marquee{display:flex;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+  .logos-track{display:flex;gap:80px;animation:scroll 35s linear infinite;flex-shrink:0;padding-right:80px}
+  .logo-item{
+    display:flex;align-items:center;justify-content:center;
+    height:64px;min-width:180px;color:#9d9d96;
+    font-family:'Bebas Neue';font-size:30px;letter-spacing:.12em;text-transform:uppercase;
+    opacity:.55;transition:opacity .3s,color .3s,transform .3s;
+    white-space:nowrap;
+  }
+  .logo-item:hover{opacity:1;color:var(--gold);transform:scale(1.05)}
+  .logo-item.serif{font-family:'Space Grotesk';font-weight:600;font-size:22px;letter-spacing:.2em}
+  .logo-item .badge{border:1.5px solid currentColor;padding:8px 16px;border-radius:6px;font-size:18px}
+
+  /* === FORM === */
+  .form-section{display:grid;grid-template-columns:1fr 1.1fr;gap:80px;align-items:start}
+  .form-card{
+    background:var(--glass);border:1px solid var(--line);padding:48px;border-radius:24px;
+    backdrop-filter:blur(10px);
+  }
+  .form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px}
+  .form-group{margin-bottom:16px}
+  .form-group label{display:block;font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:#aaa;margin-bottom:8px}
+  .form-group input,.form-group select,.form-group textarea{
+    width:100%;background:rgba(0,0,0,.4);border:1px solid var(--line);
+    color:#fff;padding:14px 16px;border-radius:12px;font-family:inherit;font-size:14px;
+    transition:all .3s;
+  }
+  .form-group input:focus,.form-group select:focus,.form-group textarea:focus{
+    outline:0;border-color:var(--accent);background:rgba(0,0,0,.6);
+  }
+  .form-group textarea{min-height:100px;resize:vertical}
+  .form-note{font-size:12px;color:#888;text-align:center;margin-top:16px}
+
+  /* === FAQ === */
+  .faq-list{margin-top:60px;max-width:900px;margin-left:auto;margin-right:auto}
+  .faq-item{
+    border-bottom:1px solid var(--line);padding:24px 0;cursor:pointer;
+    transition:all .3s;
+  }
+  .faq-q{
+    display:flex;justify-content:space-between;align-items:center;gap:24px;
+    font-size:18px;font-weight:600;
+  }
+  .faq-q .plus{
+    width:36px;height:36px;border-radius:50%;background:var(--accent);color:#000;
+    display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:300;
+    transition:transform .3s;flex-shrink:0;
+  }
+  .faq-item.open .plus{transform:rotate(45deg)}
+  .faq-a{
+    max-height:0;overflow:hidden;transition:max-height .4s ease,padding .4s;
+    color:#bbb;line-height:1.7;font-size:15px;
+  }
+  .faq-item.open .faq-a{max-height:500px;padding-top:16px}
+
+  /* === FOOTER === */
+  footer{
+    background:#070707;padding:80px 32px 40px;border-top:1px solid var(--line);
+  }
+  .footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:48px;max-width:1280px;margin:0 auto}
+  .footer-brand img{height:64px;margin-bottom:20px}
+  .footer-brand p{color:#888;font-size:14px;line-height:1.6;max-width:320px}
+  .footer-col h5{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);margin-bottom:20px}
+  .footer-col a{display:block;font-size:14px;color:#aaa;padding:6px 0;transition:color .3s}
+  .footer-col a:hover{color:var(--accent)}
+  .footer-bottom{
+    max-width:1280px;margin:60px auto 0;padding-top:24px;border-top:1px solid var(--line);
+    display:flex;justify-content:space-between;align-items:center;font-size:12px;color:#666;
+  }
+
+  /* WhatsApp */
+  .wa{
+    position:fixed;bottom:24px;right:24px;width:56px;height:56px;border-radius:50%;
+    background:#25d366;display:flex;align-items:center;justify-content:center;
+    z-index:99;box-shadow:0 10px 30px rgba(37,211,102,.4);transition:transform .3s;
+  }
+  .wa:hover{transform:scale(1.1)}
+  .wa svg{width:28px;height:28px;fill:#fff}
+
+  /* === RESPONSIVE === */
+  @media (max-width: 1024px){
+    .hero,.coach,.form-section{grid-template-columns:1fr;gap:48px}
+    .services-grid,.reviews-grid,.system-grid,.gallery{grid-template-columns:repeat(2,1fr)}
+    .stats-row{grid-template-columns:repeat(2,1fr)}
+    .stat-cell:nth-child(2){border-right:0}
+    .stat-cell:nth-child(1),.stat-cell:nth-child(2){border-bottom:1px solid var(--line)}
+    .footer-grid{grid-template-columns:1fr 1fr;gap:32px}
+  }
+  @media (max-width: 720px){
+    nav{padding:14px 20px}
+    .nav-links{display:none;position:fixed;top:80px;left:0;right:0;background:rgba(10,10,10,.98);
+      flex-direction:column;padding:32px;gap:20px;border-bottom:1px solid var(--line);backdrop-filter:blur(20px)}
+    .nav-links.open{display:flex}
+    .menu-toggle{display:block}
+    .cta-nav{display:none}
+    section{padding:80px 20px}
+    .hero{padding:120px 20px 60px}
+    .services-grid,.reviews-grid,.system-grid,.gallery,.form-row{grid-template-columns:1fr}
+    .footer-grid,.footer-bottom{grid-template-columns:1fr;flex-direction:column;gap:16px;text-align:center}
+    .form-card{padding:28px}
+  }
+
+  /* Reveal animation */
+  .reveal{opacity:0;transform:translateY(40px);transition:all .9s cubic-bezier(.2,.8,.2,1)}
+  .reveal.in{opacity:1;transform:translateY(0)}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#top" class="logo">
+    <img src="https://images.squarespace-cdn.com/content/v1/67e212bedb420561dfe952d3/98d54a64-dc23-410d-b9c8-844c94407361/Copy+of+HS_Logo+%28BLACK+NO+BG%29%5B11717%5D.png?format=1500w" alt="Hall Strength & Performance">
+  </a>
+  <div class="nav-links" id="navLinks">
+    <a href="#top">Home</a>
+    <a href="#services">Online Coaching</a>
+    <a href="#services">LFG Online</a>
+    <a href="#services">Erg Masterclasses</a>
+    <a href="#contact">Live Zoom Call</a>
+    <a href="#system">Hall Or Nothing Podcast</a>
+  </div>
+  <a href="#contact" class="cta-nav">Apply Now →</a>
+  <button class="menu-toggle" onclick="document.getElementById('navLinks').classList.toggle('open')">☰</button>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="top">
+  <div class="hero-content">
+    <div class="eyebrow"><span class="dot"></span> Premium Transformation Coaching · 2026</div>
+    <h1 class="display">
+      <span class="word">MAXIMISE</span>
+      <span class="word">OUTPUT.</span>
+      <span class="word gradient">UNLEASH</span>
+      <span class="word">POTENTIAL.</span>
+    </h1>
+    <p class="lead">Bespoke 1:1 coaching that aligns with your body's needs and builds the strength, confidence, and longevity to keep pushing limits — in the gym, on the trails, and in everyday life.</p>
+    <div class="hero-cta-row">
+      <a href="#services" class="btn btn-primary">Find Services →</a>
+      <a href="#contact" class="btn btn-outline">Apply Now</a>
+      <a href="#results" class="btn btn-ghost">See Transformations ↓</a>
+    </div>
+  </div>
+  <div class="hero-image">
+    <img src="https://hall-strength.vercel.app/images/hero.webp" alt="James Hall coaching" />
+    <div class="stat-card">
+      <div class="num">500+</div>
+      <div class="label">Transformations</div>
+    </div>
+  </div>
+</header>
+
+<!-- MARQUEE -->
+<div class="marquee">
+  <div class="marquee-track">
+    <span>Fat Loss <i class="star">✦</i> Muscle Gain <i class="star">✦</i> Body Transformation <i class="star">✦</i> 1-on-1 Coaching <i class="star">✦</i> 90-Day Results <i class="star">✦</i> Custom Nutrition <i class="star">✦</i> Elite Programming <i class="star">✦</i></span>
+    <span>Fat Loss <i class="star">✦</i> Muscle Gain <i class="star">✦</i> Body Transformation <i class="star">✦</i> 1-on-1 Coaching <i class="star">✦</i> 90-Day Results <i class="star">✦</i> Custom Nutrition <i class="star">✦</i> Elite Programming <i class="star">✦</i></span>
+  </div>
+</div>
+
+<!-- COACH -->
+<section id="coach">
+  <div class="container coach reveal">
+    <div class="coach-img">
+      <img src="https://hall-strength.vercel.app/images/client-image.png" alt="James Hall — Coach"/>
+    </div>
+    <div>
+      <span class="section-label">The Coach</span>
+      <h2 class="section-title">Who Is <em>Behind This</em></h2>
+      <p style="color:#bbb;font-size:16px;line-height:1.7;margin-bottom:20px"><strong style="color:#fff">8 Years. 500+ Clients. Zero Shortcuts.</strong></p>
+      <p style="color:#aaa;font-size:15px;line-height:1.75;margin-bottom:18px">I wasn't always built. I know what it feels like to be the skinny guy in the gym, to lose weight only to regain it, and to waste years on programs that promised the world and delivered nothing.</p>
+      <p style="color:#aaa;font-size:15px;line-height:1.75">That frustration became obsession — studying exercise science, nutrition biochemistry, and elite athletic programming at a level most trainers never reach. I tested everything on myself first. Then on clients.</p>
+      <div class="coach-badges">
+        <div class="coach-badge"><div class="b-num">CSCS</div><div class="b-lab">Certified</div></div>
+        <div class="coach-badge"><div class="b-num">L2</div><div class="b-lab">Precision Nutrition</div></div>
+        <div class="coach-badge"><div class="b-num">8 YRS</div><div class="b-lab">Experience</div></div>
+        <div class="coach-badge"><div class="b-num">500+</div><div class="b-lab">Clients</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" style="background:#0c0c0c">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-label">What I Offer</span>
+      <h2 class="section-title">Coaching <em>Services</em></h2>
+    </div>
+    <div class="services-grid">
+      <a href="#contact" class="service reveal">
+        <div class="service-num">01</div>
+        <img src="https://hall-strength.vercel.app/images/service-1.webp" alt="Online Coaching"/>
+        <div class="service-content">
+          <h3>Online Coaching</h3>
+          <p>Elite-level online coaching designed to elevate your strength, endurance, and Hyrox performance.</p>
+          <span class="service-link">Get Started →</span>
+        </div>
+      </a>
+      <a href="#contact" class="service reveal">
+        <div class="service-num">02</div>
+        <img src="https://hall-strength.vercel.app/images/service-2.webp" alt="LFG Online"/>
+        <div class="service-content">
+          <h3>James Hall's LFG Online</h3>
+          <p>LFG BUILD and ENGINE — written by a world record holder on the SkiErg and RowErg.</p>
+          <span class="service-link">Book Session →</span>
+        </div>
+      </a>
+      <a href="#contact" class="service reveal">
+        <div class="service-num">03</div>
+        <img src="https://hall-strength.vercel.app/images/service-3.webp" alt="In-Person"/>
+        <div class="service-content">
+          <h3>In-Person</h3>
+          <p>Expert-led sessions at LFG Training. Tailored programming and a motivating environment.</p>
+          <span class="service-link">Learn More →</span>
+        </div>
+      </a>
+      <a href="#contact" class="service reveal">
+        <div class="service-num">04</div>
+        <img src="https://hall-strength.vercel.app/images/service-4.webp" alt="Masterclass"/>
+        <div class="service-content">
+          <h3>Attend a Masterclass</h3>
+          <p>Learn directly from a world-record holder. Game-changing techniques and protocols.</p>
+          <span class="service-link">Inquire →</span>
+        </div>
+      </a>
+      <a href="#contact" class="service reveal">
+        <div class="service-num">05</div>
+        <img src="https://hall-strength.vercel.app/images/service-5.webp" alt="Erg Program"/>
+        <div class="service-content">
+          <h3>Buy An Erg Program</h3>
+          <p>Follow the exact training methods behind James Hall's world-record performances.</p>
+          <span class="service-link">Book Now →</span>
+        </div>
+      </a>
+      <a href="#contact" class="service reveal">
+        <div class="service-num">06</div>
+        <img src="https://hall-strength.vercel.app/images/service-6.webp" alt="ErgXcellence Course"/>
+        <div class="service-content">
+          <h3>ErgXcellence Course</h3>
+          <p>The full curriculum — coming soon. Reserve your seat today.</p>
+          <span class="service-link">Coming Soon →</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIAL HERO -->
+<section class="testimonial-hero">
+  <div class="container reveal">
+    <span class="section-label">#HallStrengthMasterclass</span>
+    <blockquote>"James's Erg Masterclass was an absolute game-changer. It transformed my technique on the erg and massively elevated my Hyrox performance — endurance, pacing, power output — all carried straight to race day."</blockquote>
+    <div class="author">Darren Forder · Forder's Gym, Birmingham</div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section style="padding:0" id="results">
+  <div class="stats-row">
+    <div class="stat-cell"><div class="n">500+</div><div class="l">Clients Transformed</div></div>
+    <div class="stat-cell"><div class="n">92%</div><div class="l">Hit Goals in 90 Days</div></div>
+    <div class="stat-cell"><div class="n">8+</div><div class="l">Years Coaching</div></div>
+    <div class="stat-cell"><div class="n">4.9★</div><div class="l">Average Rating</div></div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section>
+  <div class="container">
+    <div class="reveal">
+      <span class="section-label">Client Results</span>
+      <h2 class="section-title">What They <em>Actually Say</em></h2>
+    </div>
+    <div class="reviews-grid">
+      <div class="review reveal">
+        <div class="stars">★★★★★</div>
+        <p>"4 years training with zero visible abs. Within 14 weeks I dropped 18 lbs of pure fat and finally had the physique I thought was out of reach. The programming is next level."</p>
+        <div class="reviewer"><div class="avatar">JM</div><div><div class="name">James M.</div><div class="role">Software Engineer · Lost 18 lbs</div></div></div>
+      </div>
+      <div class="review reveal">
+        <div class="stars">★★★★★</div>
+        <p>"As a busy professional I thought I couldn't commit. I added 12 lbs of muscle in 16 weeks while working 60-hour weeks. No excuses accepted."</p>
+        <div class="reviewer"><div class="avatar">RK</div><div><div class="name">Raj K.</div><div class="role">Finance Director · +12 lbs muscle</div></div></div>
+      </div>
+      <div class="review reveal">
+        <div class="stars">★★★★★</div>
+        <p>"The nutrition protocol alone was worth 10x what I paid. Skinny-fat to athletic in 12 weeks. Confidence is through the roof."</p>
+        <div class="reviewer"><div class="avatar">DT</div><div><div class="name">Daniel T.</div><div class="role">Teacher · Complete recomp</div></div></div>
+      </div>
+      <div class="review reveal">
+        <div class="stars">★★★★★</div>
+        <p>"At 42 I thought my best years were behind me. I'm stronger now than in my 20s and have the energy to keep up with my kids."</p>
+        <div class="reviewer"><div class="avatar">MP</div><div><div class="name">Michael P.</div><div class="role">Entrepreneur · Rebuilt at 40+</div></div></div>
+      </div>
+      <div class="review reveal">
+        <div class="stars">★★★★★</div>
+        <p>"After two kids I never thought I'd get my pre-baby body back. Six months later I'm in the best shape of my life. Personal, accountable, and it works."</p>
+        <div class="reviewer"><div class="avatar">SL</div><div><div class="name">Sarah L.</div><div class="role">Marketing Manager · Postpartum</div></div></div>
+      </div>
+      <div class="review reveal">
+        <div class="stars">★★★★★</div>
+        <p>"Erg PRs every month. The programming respects recovery while pushing real intensity. James knows exactly what he's doing."</p>
+        <div class="reviewer"><div class="avatar">AH</div><div><div class="name">Alex H.</div><div class="role">Hyrox Athlete · Pro qualifier</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SYSTEM -->
+<section id="system" style="background:#0c0c0c">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-label">The System</span>
+      <h2 class="section-title">What You <em>Get</em></h2>
+      <p style="color:#aaa;font-size:16px;max-width:680px;line-height:1.7">Every component is engineered around one goal: getting you a dramatically better physique as fast as humanly possible. No fluff. No templates. No cookie-cutter nonsense.</p>
+    </div>
+    <div class="system-grid">
+      <div class="system-card reveal"><div class="step">01</div><h4>Fully Custom Training Plan</h4><p>Written for your body, goals, schedule, and equipment. Updated every 4 weeks. Never a template.</p></div>
+      <div class="system-card reveal"><div class="step">02</div><h4>Precision Nutrition Protocol</h4><p>Calorie targets, macros, meal timing, and flexible food choices that fit your real life.</p></div>
+      <div class="system-card reveal"><div class="step">03</div><h4>Weekly 1-on-1 Check-ins</h4><p>Private video or voice. Review progress and adjust the plan in real time. Zero ghosting.</p></div>
+      <div class="system-card reveal"><div class="step">04</div><h4>24/7 Direct Messaging</h4><p>Direct chat with your coach. Same-day answers. Never stuck, confused, or left behind.</p></div>
+      <div class="system-card reveal"><div class="step">05</div><h4>Progress Tracking System</h4><p>Structured weekly data — weight, measurements, photos, lifts. Watch the transformation happen.</p></div>
+      <div class="system-card reveal"><div class="step">06</div><h4>Mindset & Lifestyle Coaching</h4><p>Habits, stress management, sleep, and the mental edge that separates finishers from quitters.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY (autoplay videos + images) -->
+<section id="gallery">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-label">Media Gallery</span>
+      <h2 class="section-title">Training <em>Moments</em></h2>
+      <p style="color:#aaa;font-size:16px">Real sessions. Real intensity. Real athletes — straight from the floor.</p>
+    </div>
+    <div class="vgallery">
+      <div class="vg-item vg-big reveal">
+        <video autoplay muted loop playsinline preload="auto">
+          <source src="https://hall-strength.vercel.app/images/v1.mp4" type="video/mp4">
+        </video>
+        <span class="vg-tag gold">Live · Erg</span>
+      </div>
+      <div class="vg-item vg-wide reveal">
+        <img src="https://hall-strength.vercel.app/images/i1.webp" alt="Training session"/>
+        <span class="vg-tag">Strength Floor</span>
+      </div>
+      <div class="vg-item vg-sm reveal">
+        <img src="https://hall-strength.vercel.app/images/i2.jpg" alt="Posing"/>
+        <span class="vg-tag">Backstage</span>
+      </div>
+      <div class="vg-item vg-sm reveal">
+        <video autoplay muted loop playsinline preload="auto">
+          <source src="https://hall-strength.vercel.app/images/v2.mp4" type="video/mp4">
+        </video>
+        <span class="vg-tag gold">Live · Hyrox</span>
+      </div>
+      <div class="vg-item vg-wide reveal">
+        <video autoplay muted loop playsinline preload="auto">
+          <source src="https://hall-strength.vercel.app/images/v3.mp4" type="video/mp4">
+        </video>
+        <span class="vg-tag gold">Live · World Record Pace</span>
+      </div>
+      <div class="vg-item vg-sm reveal">
+        <img src="https://hall-strength.vercel.app/images/i4.webp" alt="Coaching"/>
+        <span class="vg-tag">Coaching Cue</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CLIENT / FEATURED LOGOS -->
+<section class="clients" style="padding:64px 0">
+  <div class="clients-label">Trusted by athletes & featured in</div>
+  <div class="logos-marquee">
+    <div class="logos-track">
+      <div class="logo-item">Concept2</div>
+      <div class="logo-item serif">HYROX</div>
+      <div class="logo-item"><span class="badge">LFG</span></div>
+      <div class="logo-item">SkiErg</div>
+      <div class="logo-item serif">Men's Health</div>
+      <div class="logo-item">RowErg</div>
+      <div class="logo-item serif">BarBend</div>
+      <div class="logo-item">Forder's Gym</div>
+      <div class="logo-item serif">Athletic Greens</div>
+      <div class="logo-item">PRO/TEAM UK</div>
+    </div>
+    <div class="logos-track" aria-hidden="true">
+      <div class="logo-item">Concept2</div>
+      <div class="logo-item serif">HYROX</div>
+      <div class="logo-item"><span class="badge">LFG</span></div>
+      <div class="logo-item">SkiErg</div>
+      <div class="logo-item serif">Men's Health</div>
+      <div class="logo-item">RowErg</div>
+      <div class="logo-item serif">BarBend</div>
+      <div class="logo-item">Forder's Gym</div>
+      <div class="logo-item serif">Athletic Greens</div>
+      <div class="logo-item">PRO/TEAM UK</div>
+    </div>
+  </div>
+</section>
+
+<!-- FORM -->
+<section id="contact" style="background:#0c0c0c">
+  <div class="container form-section">
+    <div class="reveal">
+      <span class="section-label">Start Your Journey</span>
+      <h2 class="section-title">Book Your <em>Free Consultation</em></h2>
+      <p style="color:#aaa;font-size:16px;line-height:1.7;margin-bottom:32px">Take the first step toward your transformation. Fill out the form and I'll get back to you within 24 hours to schedule your session.</p>
+      <div style="display:flex;flex-direction:column;gap:16px">
+        <div style="display:flex;align-items:center;gap:12px;color:#ccc;font-size:14px"><span style="color:var(--accent);font-size:20px">✓</span> Custom programming after the call</div>
+        <div style="display:flex;align-items:center;gap:12px;color:#ccc;font-size:14px"><span style="color:var(--accent);font-size:20px">✓</span> No-pressure, real conversation</div>
+        <div style="display:flex;align-items:center;gap:12px;color:#ccc;font-size:14px"><span style="color:var(--accent);font-size:20px">✓</span> Limited spots — applications reviewed in 24h</div>
+      </div>
+    </div>
+    <form class="form-card reveal" onsubmit="event.preventDefault();this.innerHTML='<div style=&quot;text-align:center;padding:40px 0&quot;><div style=&quot;width:64px;height:64px;background:var(--accent);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 20px;color:#000;font-size:32px;font-weight:700&quot;>✓</div><h3 style=&quot;font-family:Bebas Neue;font-size:32px;margin-bottom:12px&quot;>Application Received!</h3><p style=&quot;color:#aaa&quot;>I&apos;ll review and contact you within 24 hours.</p></div>'">
+      <div class="form-row">
+        <div class="form-group"><label>First Name</label><input type="text" required></div>
+        <div class="form-group"><label>Last Name</label><input type="text" required></div>
+      </div>
+      <div class="form-row">
+        <div class="form-group"><label>Email</label><input type="email" required></div>
+        <div class="form-group"><label>Phone</label><input type="tel"></div>
+      </div>
+      <div class="form-group"><label>Coaching Type</label>
+        <select><option>Performance (Erg / Strength / Hybrid)</option><option>Fat loss / get lean</option><option>General fitness & confidence</option></select>
+      </div>
+      <div class="form-row">
+        <div class="form-group"><label>Primary Goal</label>
+          <select><option>Fat Loss</option><option>Muscle Gain</option><option>Body Recomposition</option><option>Athletic Performance</option><option>General Health</option></select>
+        </div>
+        <div class="form-group"><label>Training Days</label>
+          <select><option>2 days</option><option>3 days</option><option>4 days</option><option>5 days</option><option>6 days</option></select>
+        </div>
+      </div>
+      <div class="form-group"><label>Tell me about your goals (optional)</label><textarea></textarea></div>
+      <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center">Submit Application →</button>
+      <p class="form-note">Limited spots available · Reviewed within 24 hours</p>
+    </form>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="container">
+    <div class="reveal" style="text-align:center">
+      <span class="section-label">Common Questions</span>
+      <h2 class="section-title">FAQ</h2>
+      <p style="color:#aaa;font-size:16px">Every question you're thinking — answered directly.</p>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item" onclick="this.classList.toggle('open')">
+        <div class="faq-q"><span>How fast will I see results?</span><span class="plus">+</span></div>
+        <div class="faq-a">Most clients notice visible changes in the first 3–4 weeks. Significant transformation typically takes 10–16 weeks depending on your starting point and consistency.</div>
+      </div>
+      <div class="faq-item" onclick="this.classList.toggle('open')">
+        <div class="faq-q"><span>Do I need a gym membership or equipment?</span><span class="plus">+</span></div>
+        <div class="faq-a">Gym access gives the best results, but programs can be written around a home setup with minimal equipment. Your program is built around what you have available.</div>
+      </div>
+      <div class="faq-item" onclick="this.classList.toggle('open')">
+        <div class="faq-q"><span>I'm a complete beginner — is this right for me?</span><span class="plus">+</span></div>
+        <div class="faq-a">Yes. Beginners often see the most dramatic transformations because their bodies respond strongly to a well-structured program. No experience required — just commitment.</div>
+      </div>
+      <div class="faq-item" onclick="this.classList.toggle('open')">
+        <div class="faq-q"><span>I'm really busy. Will I have time for this?</span><span class="plus">+</span></div>
+        <div class="faq-a">Our busiest clients — CEOs, doctors, engineers — get incredible results. Three 45-minute sessions per week is often enough when programming is dialed in.</div>
+      </div>
+      <div class="faq-item" onclick="this.classList.toggle('open')">
+        <div class="faq-q"><span>What's the cost of coaching?</span><span class="plus">+</span></div>
+        <div class="faq-a">Pricing is discussed on the strategy call after your application is approved. Every program is custom-built, so pricing isn't published publicly.</div>
+      </div>
+      <div class="faq-item" onclick="this.classList.toggle('open')">
+        <div class="faq-q"><span>What if I don't see results?</span><span class="plus">+</span></div>
+        <div class="faq-a">If you follow the program as prescribed and don't see meaningful progress, we'll work with you at no extra cost until you do.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <img src="https://hall-strength.vercel.app/images/logo.png" alt="Hall Strength" onerror="this.style.display='none'">
+      <p>Premium 1:1 transformation coaching. Engineered for serious athletes who refuse to settle for average output.</p>
+    </div>
+    <div class="footer-col">
+      <h5>Coaching</h5>
+      <a href="#services">Online Coaching</a>
+      <a href="#services">LFG Online</a>
+      <a href="#services">In-Person</a>
+      <a href="#services">Erg Programs</a>
+    </div>
+    <div class="footer-col">
+      <h5>Connect</h5>
+      <a href="#contact">Live Zoom Call</a>
+      <a href="#system">Hall Or Nothing Podcast</a>
+      <a href="#contact">Apply Now</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <div class="footer-col">
+      <h5>Follow</h5>
+      <a href="#">Instagram</a>
+      <a href="#">YouTube</a>
+      <a href="#">TikTok</a>
+      <a href="#">Spotify</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div>© 2026 Hall Strength & Performance. All rights reserved.</div>
+    <div>Crafted for high performers.</div>
+  </div>
+</footer>
+
+<a href="https://wa.me/" class="wa" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.692 5.547l-.999 3.648 3.796-.994zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.371-.025-.52-.075-.149-.669-1.611-.916-2.206-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413z"/></svg>
+</a>
+
+<script>
+  // reveal on scroll
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  },{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
